@@ -1,0 +1,38 @@
+.app-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.profile-card {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column; /* العناصر تكون عمودية */
+  align-items: center;    /* توسيط العناصر */
+  padding: 20px;
+  border: 5px solid #007bff; /* كبر البوردير */
+  border-radius: 15px;
+  text-align: center;
+  background-color: #f0f8ff;
+}
+
+.profile-img {
+  width: 250px;          /* كبر الصورة */
+  height: 250px;         /* نخليها مربعة */
+  border-radius: 50%;    /* صورة مدورة */
+  border: 4px solid #007bff; /* بوردير للصورة */
+}
+
+.toggle-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px; /* يبعد الزر عن البروفيل */
+}
+
+
+.timer {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #333;
+}
